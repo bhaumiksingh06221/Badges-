@@ -1,5 +1,1 @@
-i# Badges-yjjjjjjjjjjjjjjjjjj
-ukfyi
-iuj,
-yyyl
-ku
+print("hello world")
